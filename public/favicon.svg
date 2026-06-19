@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Creator Voice Video Generator">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18202B" />
+      <stop offset="0.55" stop-color="#0C1118" />
+      <stop offset="1" stop-color="#05070A" />
+    </linearGradient>
+    <linearGradient id="gold" x1="20" y1="16" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0C96D" />
+      <stop offset="1" stop-color="#D8B45F" />
+    </linearGradient>
+    <linearGradient id="green" x1="14" y1="42" x2="50" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BD6AD" />
+      <stop offset="1" stop-color="#A7F3D0" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="8.5" y="8.5" width="47" height="47" rx="12" fill="none" stroke="#D8B45F" stroke-opacity="0.26" />
+  <path d="M25 19.5C25 17.9 26.8 17 28.1 17.9L43.6 29.4C44.7 30.2 44.7 31.8 43.6 32.6L28.1 44.1C26.8 45 25 44.1 25 42.5V19.5Z" fill="url(#gold)" />
+  <path d="M14 43C16.5 43 16.5 38 19 38C21.5 38 21.5 48 24 48C26.5 48 26.5 36 29 36C31.5 36 31.5 50 34 50C36.5 50 36.5 39 39 39C41.5 39 41.5 46 44 46C46.5 46 46.5 42 50 42" fill="none" stroke="url(#green)" stroke-width="4" stroke-linecap="round" />
+</svg>
